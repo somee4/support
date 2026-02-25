@@ -1,0 +1,16 @@
+# somee4 — Issues & Feature Requests
+
+This repository is used to track issues and feature requests for apps released under the _somee4_ brand.
+
+> Built and maintained by an independent developer. I focus on simple, reliable apps.
+
+→ [**Track Issue**](https://github.com/somee4/support/issues) 🐛
+
+→ [**Suggest Feature**](https://github.com/somee4/support/issues)
+
+For individual assistance, please reach out [via email](mailto:support@somee4.com).
+
+## Related Links
+
+- [Apps](https://apps.somee4.com)
+- [Apps on the App Store](https://apps.apple.com/developer/~~~)
