@@ -1,6 +1,6 @@
-# somee4 — Issues & Feature Requests
+# Somee Lab — Issues & Feature Requests
 
-This repository is used to track issues and feature requests for apps released under the _somee4_ brand.
+This repository is used to track support requests, bug reports, and feature ideas for apps published by Somee Lab.
 
 > Built and maintained by an independent developer. I focus on simple, reliable apps.
 
@@ -13,4 +13,4 @@ For individual assistance, please reach out [via email](mailto:support@somee4.co
 ## Related Links
 
 - [Apps](https://apps.somee4.com)
-- [Apps on the App Store](https://apps.apple.com/developer/~~~)
+- [Apps on the App Store](https://apps.apple.com/developer/yonghui-jeong/id1878086523)
